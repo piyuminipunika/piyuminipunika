@@ -1,16 +1,25 @@
-## Hi there 👋
+# Welcome 👋
 
-<!--
-**piyuminipunika/piyuminipunika** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an Electrical & Electronic Engineering undergraduate passionate about embedded systems, FPGA design, robotics, control engineering, computational methods, and innovative hardware-software solutions.
 
-Here are some ideas to get you started:
+This repository contains my engineering projects, simulations, assignments, and research-oriented implementations developed using Python, microcontrollers, numerical methods, digital hardware design, and modern engineering tools.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Areas of Interest
+- Embedded Systems
+- FPGA & Digital System Design
+- Robotics & Automation
+- Control Systems
+- Signal Processing
+- Intelligent Systems
+
+## Technologies & Tools
+- Python
+- C / Embedded C
+- Arduino
+- MATLAB
+- Verilog / VHDL
+- Microcontrollers
+- FPGA Development Boards
+
+## Goals
+To design practical, efficient, and innovative engineering solutions with strong analytical thinking, custom system design, and real-world implementation approaches.
