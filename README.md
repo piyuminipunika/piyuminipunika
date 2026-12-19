@@ -12,6 +12,12 @@ This repository contains my engineering projects, simulations, assignments, and 
 - Signal Processing
 - Intelligent Systems
 
+### 🌐 Explore My Robotics Portfolio
+
+Discover my robotics projects, autonomous navigation research, and engineering journey.
+
+[![Visit My Portfolio](https://img.shields.io/badge/🌐_Visit_My_Robotics_Portfolio-00C2FF?style=for-the-badge)](https://piyuminipunika.github.io/)
+
 ## Technologies & Tools
 - Python
 - C / Embedded C
